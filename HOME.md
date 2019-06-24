@@ -6,14 +6,12 @@ INDEX
 
 [１．WWDCとは？](https://github.com/yky0126/WWDC2019-Report/wiki/1-.-WWDC%E3%81%A8%E3%81%AF%EF%BC%9F)
 
-２．開催前、アップルから言及した内容
+２．IOS 13 アップデート*
 
-３．IOS 13 アップデート*
+３．IPAD OS
 
-４．IPAD OS
+４．MAC OS Catalina
 
-５．MAC OS Catalina
+５．Watch OS 6
 
-６．Watch OS 6
-
-７．Pro Display XDR , Mac Pro
+６．Pro Display XDR , Mac Pro
