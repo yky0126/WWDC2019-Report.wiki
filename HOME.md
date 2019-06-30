@@ -13,6 +13,6 @@ Welcome to the WWDC2019-Report wiki!
 
 [４．MAC OS Catalina](https://github.com/yky0126/WWDC2019-Report/wiki/4-.-MAC-OS-Catalina)
 
-５．Watch OS 6
+[５．Watch OS 6](https://github.com/yky0126/WWDC2019-Report/wiki/5-.-Watch-OS-6)
 
 ６．Pro Display XDR , Mac Pro
