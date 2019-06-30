@@ -15,4 +15,4 @@ Welcome to the WWDC2019-Report wiki!
 
 [５．Watch OS 6](https://github.com/yky0126/WWDC2019-Report/wiki/5-.-Watch-OS-6)
 
-６．Pro Display XDR , Mac Pro
+[６．Pro Display XDR , Mac Pro](https://github.com/yky0126/WWDC2019-Report/wiki/6-.-Pro-Display-XDR-,-Mac-Pro)
