@@ -11,7 +11,7 @@ Welcome to the WWDC2019-Report wiki!
 
 [３．iPAD OS](https://github.com/yky0126/WWDC2019-Report/wiki/3-.-iPad-OS)
 
-４．MAC OS Catalina
+[４．MAC OS Catalina](https://github.com/yky0126/WWDC2019-Report/wiki/4-.-MAC-OS-Catalina)
 
 ５．Watch OS 6
 
